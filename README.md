@@ -49,7 +49,8 @@ The automation script performs the following tasks:
   - Generates ranked watershed outputs
 
 # Resulting Map
-<img width="3300" height="2550" alt="Hydrological Complexity Across the Region" src="https://github.com/user-attachments/assets/9713bb42-3a3c-459f-afea-3cfd5d3f3015" />
+<img width="3300" height="2550" alt="Hydrological Complexity Across the Region" src="https://github.com/user-attachments/assets/c361280b-0ee7-4263-a4ce-8a7afb72069b" />
+
 
 # Summary Statistics
   - Watersheds Analyzed: 1,358
